@@ -1,0 +1,6 @@
+interface:
+  display_name: "越秀汇报与培训课件 6.0"
+  short_description: "结合张总和杨总的汇报思路，制作越秀年终总结、述职、战略汇报和培训课件。"
+  default_prompt: "使用 $yuexiu-company-presentation，按本次材料、场合和听众完成交付。汇报先从张总和杨总两方面判断内容和顺序，讲清角色、选择与结果，检查目录、过渡、版式和真实放映画面后再交。"
+policy:
+  allow_implicit_invocation: true
