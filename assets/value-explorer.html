@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>年度价值复盘 · 越秀汇报 V6.1 虚构示例</title>
+<style>*{box-sizing:border-box}
+:root{font:clamp(16px,1.3vw,24px)/1.55 "Microsoft YaHei UI","Microsoft YaHei","PingFang SC",sans-serif;--paper:#f9f8f4;--ink:#123a3c;--dim:#475f63;--line:#c4d3cf;--amber:#ae4a12;--green:#00685e;--warmbar:#d1743d;--coolbar:#08786d;--rule:#d9e4e0;background:var(--paper);color:var(--ink);font-variant-numeric:tabular-nums}
+body{margin:0;background:var(--paper);color:var(--ink);min-height:100svh}.onPaper{display:none}
+body[data-view=value]{--paper:#082f32;--ink:#f7f5eb;--dim:#c7dad5;--line:#386061;--green:#7ee0c6;--amber:#ffb980;--coolbar:#72d9bc;--warmbar:#f6a363}
+.wrap{width:min(87vw,1560px);margin:auto}
+h1,h2,h3,p{margin:0}header,button,select{font:inherit;color:inherit}
+a,button{cursor:pointer;background:none;border:none;color:inherit;text-decoration:none;padding:0;text-align:left}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+[hidden],.printonly{display:none!important}
+nav,.nav,.wordmark,.chooser,.hero,.base,.middle,.dialogbar{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.nav{height:4.4rem;border-bottom:1px solid var(--line);font-size:.84rem}
+.wordmark{font-size:1rem;font-weight:700;gap:.8rem;letter-spacing:.024em}
+.wordmark small,.chooser{font-size:.77rem;color:var(--dim);font-weight:400}
+.chooser{gap:.55rem}
+select{font-size:.8rem;padding:.34rem .6rem;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);cursor:pointer}
+nav{gap:2rem}nav a{color:var(--dim);padding:.43rem 0;border-bottom:2px solid transparent}
+nav a[aria-current],a:hover,button:hover{color:var(--green);border-color:currentColor}
+main>section{min-height:calc(100svh - 4.4rem);padding:1.55rem 0;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{font-size:.85rem;color:var(--green);letter-spacing:.085em;font-weight:700;margin:0 0 .63rem}
+h1{font-size:clamp(32px,3.14vw,64px);letter-spacing:-.025em;line-height:1.32;font-weight:700;text-wrap:pretty}
+#value h1{font-family:"STZhongsong","Songti SC","SimSun",serif;font-size:clamp(34px,3.77vw,78px);letter-spacing:-.02em}
+h2{line-height:1.45;font-size:1.25rem}
+p{color:var(--dim);line-height:1.6;text-wrap:pretty;overflow-wrap:anywhere}
+.hero{margin:1.1rem 0 1.6rem;justify-content:space-between}
+.total{display:flex;gap:1.2rem;align-items:baseline;margin-bottom:.94rem}
+.total strong{font:400 clamp(100px,10.7vw,235px)/.98 Georgia,serif;letter-spacing:-.04em;color:#fff8e9;max-width:100%;overflow-wrap:anywhere}
+.total strong.compact{font-size:min(7vw,8rem)}
+.total span{font-size:1.68rem;margin-left:.2rem}
+.hero p{max-width:34em;min-height:1.6em;font-size:1.06rem}
+.wheel{position:relative;width:clamp(166px,min(17vw,28vh),340px);aspect-ratio:1;flex:none;margin-right:8%}
+.ring,.center{position:absolute;inset:0;border-radius:50%}
+.ring{background:conic-gradient(var(--coolbar) var(--ratio),var(--warmbar) 0)}
+.center{display:flex;align-items:center;justify-content:center;flex-direction:column;background:var(--paper);inset:11%;font-size:clamp(12px,1.04vw,22px);color:var(--dim)}
+.center b{font:600 clamp(28px,2.56vw,65px)/1.3 Arial,sans-serif;color:var(--ink);letter-spacing:-.04em}
+#groups,.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5.5%}
+.cost{--accent:var(--amber);--fill:var(--warmbar)}.time{--accent:var(--green);--fill:var(--coolbar)}
+.group{padding-top:.74rem;border-top:.17rem solid var(--fill)}
+.middle{justify-content:flex-start;gap:1.35rem;align-items:baseline;margin-bottom:.34em}
+.middle strong{font-size:1.56rem;color:var(--accent)}
+.group p{font-size:.94rem}
+.base{margin-top:1.8rem;padding-top:.9rem;border-top:1px solid var(--line);font-size:.84rem}
+.base a{flex:none;font-weight:700;color:var(--green);font-size:.95rem}
+.tablebox{margin:1.38rem 0 .25rem}
+table{table-layout:fixed;text-align:left;border-collapse:collapse;width:100%;font-size:1.04rem}
+td,th{padding:.82rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+thead th{font-size:.88rem;color:var(--dim);font-weight:400;padding:.38rem 0 .66rem;border-color:var(--ink)}
+th:first-child{width:24%}th:nth-child(2){width:16%}th:nth-child(4){width:13%}
+td:nth-child(n+3),th:nth-child(n+3){text-align:right}
+td:nth-child(2){color:var(--accent);font-size:.94rem;font-weight:600}
+tbody th button{font-weight:600;width:100%}
+.open{font-weight:400;margin-left:.55rem;color:var(--dim);font-size:.78em}
+tbody tr:hover,tbody tr:focus-within{background:#ecf0ea}
+.metric{position:relative}
+.metric b{position:relative;display:inline-block;min-width:5.4rem;font-size:1.08rem;background:var(--paper)}
+.metric .track{position:absolute;left:0;right:6.5rem;top:calc(50% - .35rem);background:var(--rule)}
+.track i{display:block;height:.7rem;background:var(--fill);transform-origin:left}
+#method .examples{margin-top:2.2rem}
+article{border-top:.18rem solid var(--fill);padding-top:1.03rem;display:flex;align-items:flex-start;flex-direction:column}
+article small{font-weight:700;color:var(--accent);font-size:.96rem;letter-spacing:.05em}
+article h2{font-size:1.6rem;margin:.6rem 0 .55rem}
+article p{font-size:.98rem}
+article p:first-of-type{min-height:3.3em}article p:last-of-type{flex:1}
+.eq{margin:1.55rem 0;padding:1.1rem 1.17rem;background:#edf1ed;color:var(--ink);width:100%;overflow-wrap:anywhere}
+.eq small{display:block;font-weight:400;color:var(--dim);font-size:.85rem;letter-spacing:0;margin-bottom:.53rem}
+.eq strong{font-size:1.16rem;line-height:1.4;color:var(--accent)}
+article button{margin-top:1rem;font-weight:600;border-bottom:1px solid;padding:.17rem 0;font-size:.88rem;color:var(--accent)}
+dialog{width:min(91vw,38rem);padding:1.6rem 2rem 2.1rem;border:none;background:#fffef9;color:#123a3c;max-height:88svh;box-shadow:0 20px 86px #07242942;overflow-wrap:anywhere}
+dialog::backdrop{background:#081e23aa}
+.dialogbar{font-size:.92rem;color:#475f63;border-bottom:1px solid #c4d3cf;padding-bottom:.78rem}
+#close{border:1px solid #a7bab5;padding:.25rem .7rem}
+dialog h2{margin:1.15rem 0 .48rem;font-size:1.72rem}
+dialog h3{font-size:1rem;margin:1rem 0 .3rem}
+dialog p{font-size:.96rem;color:#475f63}
+dialog .eq{margin:1.2rem 0 .72rem}
+@media(prefers-reduced-motion:no-preference){
+ .track i{animation:draw .55s cubic-bezier(.22,.82,.37,1) both}
+ .ring{animation:enter .48s ease-out}
+ @keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+ @keyframes enter{from{opacity:.35;transform:rotate(-14deg)}to{opacity:1;transform:none}}
+}
+@media(max-width:1020px){.wrap{width:92vw}nav{gap:1.1rem}.nav{gap:.66rem}.chooser{font-size:0;gap:0}.wheel{margin-right:4%}}
+@media(max-width:780px){
+ :root{font-size:16px}
+ .wrap{width:89vw}.nav{height:auto;flex-wrap:wrap;padding-top:1rem;gap:.78rem}.wordmark{gap:.47rem}
+ .wordmark small{font-size:.69rem}.chooser{margin-left:auto}
+ nav{order:3;width:100%;gap:.2rem;font-size:.84rem}
+ main>section{justify-content:flex-start;min-height:0;padding:1.7rem 0 2rem}
+ h1,#value h1{font-size:clamp(26px,6.6vw,38px)}
+ .hero{align-items:flex-start;gap:1rem;margin:1.7rem 0}
+ .wheel{width:clamp(105px,30vw,156px);margin-right:0}.center{font-size:.6rem}.center b{font-size:1.4rem}
+ .total{gap:.4rem}.total strong,.total strong.compact{font-size:clamp(34px,12vw,70px)}.total span{font-size:1rem}
+ .hero p{font-size:.89rem}
+ #groups,.examples{grid-template-columns:1fr;gap:1.7rem}
+ .middle{justify-content:space-between;gap:.35rem}.middle strong{font-size:1.26rem}.middle h2{font-size:1.08rem}
+ .base{flex-direction:column;align-items:flex-start;gap:.8rem}
+ table{font-size:.88rem}thead th,td:nth-child(2){font-size:.76rem}
+ th:first-child{width:32%}th:nth-child(2){width:19%}th:nth-child(4){width:17%}
+ th{padding-right:.27rem}.metric b{font-size:.88rem;min-width:0}
+ .metric .track{top:auto;bottom:.43rem;right:0}.track i{height:.2rem}
+ .open{margin-left:.13rem}dialog{padding:1.2rem}article p:first-of-type{min-height:auto}.eq strong{font-size:1rem}
+}
+@media(max-width:780px){h1,#value h1{text-wrap:balance}.chooser select{max-width:42vw}.hero p{line-break:strict}#leading{line-height:1.48}}
+@media print{
+ .onScreen{display:none}.onPaper{display:inline}
+ @page{size:320mm 180mm;margin:0}
+ :root{font-size:15px}
+ body,body[data-view]{--paper:white;--ink:#123a3c;--line:#c4d3cf;--dim:#475f63;--amber:#ae4a12;--green:#00685e;--warmbar:#d1743d;--coolbar:#08786d}
+ header,.base a,dialog,dialog::backdrop,.open,article button{display:none!important}
+ *{animation:none!important;print-color-adjust:exact}
+ .wrap{width:89%}
+ main>section,main>section[hidden],main>section.printonly{display:flex!important;min-height:179mm;break-after:page;padding:3rem 0 1.2rem;position:relative;justify-content:center}
+ main>section:last-child{break-after:auto}
+ main>section:before{content:"年度价值复盘　/　虚构示例　 ·　" attr(data-mode);position:absolute;top:1.45rem;left:0;color:var(--dim);font-size:.86rem}
+ h1,#value h1{font-size:2.45rem}
+ .total strong{color:var(--ink);font-size:7rem}
+ .hero{margin:1.4rem 0}
+ .wheel{width:12rem}
+ tbody button{color:var(--ink)}
+ #records{margin-top:.8rem}#records div{border-top:1px solid var(--line);padding:.42rem 0;break-inside:avoid}
+ #records h2{font-size:1.04rem}#records p{font-size:.89rem}
+ tr{break-inside:avoid}
+}
+</style></head>
+<body data-view="value">
+<header><div class="wrap nav"><div class="wordmark">年度价值复盘 <small>虚构示例</small></div>
+<nav aria-label="页面"><a href="#value">01　综合价值</a><a href="#mix">02　项目比较</a><a href="#method">03　计算依据</a></nav>
+<label class="chooser">数据情景<select aria-label="数据情景" id="scenario">
+<option value="normal">完整记录</option><option value="missing">缺一项单价</option><option value="removed">移除一项</option></select></label></div></header>
+<main class="wrap">
+<section id="value">
+<div class="eyebrow" id="count"></div>
+<h1 id="claim"></h1>
+<div class="hero">
+<div><div class="total"><strong id="total"></strong><span id="unit">万元</span></div>
+<p id="hours"></p></div>
+<div class="wheel"><div class="ring" aria-hidden="true"></div>
+<div class="center"><span id="ringlabel"></span><b id="ratio"></b></div></div>
+</div>
+<div id="groups"></div>
+<div class="base"><p id="caveat"></p><a href="#mix">逐项看金额　→</a></div>
+</section>
+<section id="mix" hidden>
+<div class="eyebrow">项目比较　 /　金额单位为万元</div>
+<h1 id="leading"></h1>
+<div class="tablebox"><table aria-label="各项目金额、类别及占比"><thead><tr><th>项目</th><th>类别</th><th>金额</th><th>占比</th></tr></thead><tbody id="detailRows"></tbody></table></div>
+<div class="base"><p id="basis"></p><a href="#method">核对计算依据　→</a></div>
+</section>
+<section id="method" hidden>
+<div class="eyebrow">计算依据　 /　代表项目</div>
+<h1 id="methodTitle"></h1>
+<div class="examples"></div>
+<div class="base"><p id="methodNote"></p><a href="#mix">←　返回项目比较</a></div>
+</section>
+<section id="evidence" class="printonly"><h1>逐项计算记录</h1><div id="records"></div></section>
+</main>
+<dialog aria-labelledby="project"><div class="dialogbar"><span id="kind"></span><button id="close" type="button">关闭　×</button></div><div id="detail"></div></dialog>
+<script>
+'use strict';
+// Fictional records. Amounts are derived. A missing rate must stay distinct from zero.
+const rows=[
+ {id:'device',kind:'cost',name:'设备选型',n:80,unit:'台',rate:2500,scope:'按同配置报价比较，实际节支以采购记录为准。',source:'设备清单与同配置报价',change:'功能相同的设备，优先选用单价更低的方案。'},
+ {id:'archive',kind:'cost',name:'资料整理',n:1000,unit:'份',rate:60,scope:'单价已包含复核。与其他项目的人工工时分开。',source:'资料批次表与外包报价',change:'统一交付格式后，同一份资料的外包处理报价下降。'},
+ {id:'license',kind:'cost',name:'授权整合',n:50,unit:'席',rate:800,scope:'仅比较同一授权期限、同一功能范围内的年度报价。',source:'授权方案对照表',change:'分散购买的软件授权改为集中采购。'},
+ {id:'test',kind:'time',name:'研发测试',n:2400,unit:'条',min:30,rate:200,scope:'只算起草和复核用时。释放工时用于其他测试任务，薪酬支出未相应减少。',source:'测试工作日志和工时标准',change:'测试人员复核自动生成的用例，补充边界条件，减少从头起草的时间。'},
+ {id:'bill',kind:'time',name:'账单核对',n:6000,unit:'单',min:10,rate:120,scope:'统计本期有效账单，已扣除复核和返工用时。',source:'账单明细和工时标准',change:'系统先对账，财务人员重点核查差异项。'},
+ {id:'ticket',kind:'time',name:'工单分类',n:1500,unit:'单',min:20,rate:180,scope:'只计算分类环节。工单后续处理时间不计入。',source:'工单处理记录和工时标准',change:'工单自动分流，人工只核对低置信度项。'}
+];
+
+const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+const categories={cost:'降本潜力',time:'产能折算'};
+const el=(tag,text,cls)=>{
+ const e=document.createElement(tag);
+ if(text!=null)e.textContent=String(text);
+ if(cls)e.className=cls;
+ return e;
+};
+const money=cents=>cents===null?'待核':fmt(cents/1000000);
+const fmt=n=>Number.isFinite(n)?n.toLocaleString('zh-CN',{maximumFractionDigits:6}):'待核';
+const numeric=v=>typeof v==='number'&&Number.isFinite(v);
+const positiveOrZero=v=>numeric(v)&&v>=0;
+const add=list=>list.reduce((a,x)=>a+x.amount,0);
+const fallback=(v,text)=>typeof v==='string'&&v.trim()?v.trim():text;
+function derive(raw,index){
+ const {n,min,rate,kind}=raw;
+ const operable=positiveOrZero(n);
+ const hours=kind==='time'&&operable&&numeric(min)&&Number.isFinite(n*min/60)?n*min/60:null;
+ const qty=kind==='cost'&&operable?n:hours;
+ const calc=qty!==null&&numeric(rate)?Math.round(qty*rate*100):null;
+ const amount=Number.isSafeInteger(calc)?calc:null;
+ const reason=!['cost','time'].includes(kind)?'类别待核':!operable?'数量待核':qty===null?'工时待核':
+  !numeric(rate)?kind==='cost'?'价差待核':'单价待核':amount===null?'金额待核':'';
+ return {...raw,index,name:fallback(raw.name,'未命名项目'),unit:fallback(raw.unit,'项'),hours,amount,reason,
+  category:['cost','time'].includes(kind)?categories[kind]:'类别待核'};
+}
+function calculate(input){
+ const list=input.map(derive), priced=list.filter(x=>x.amount!==null), missing=list.filter(x=>x.amount===null);
+ const total=add(priced);
+ const known=Number.isSafeInteger(total)&&priced.length>0;
+ const comparable=known&&total>0&&priced.every(x=>x.amount>=0);
+ const parts=['cost','time'].map(kind=>{const inGroup=list.filter(x=>x.kind===kind);
+  const complete=inGroup.filter(x=>x.amount!==null);return {kind,all:inGroup,n:complete.length,sum:complete.length?add(complete):null}
+ }).filter(x=>x.all.length);
+ const ordered=list.slice().sort((x,y)=>x.amount===null?(y.amount===null?0:1):y.amount===null?-1:y.amount-x.amount);
+ return {list,ordered,missing,priced,total,known,comparable,parts};
+}
+function share(v,m){
+ if(v===null||!m.comparable)return '—';
+ const p=v/m.total*100;
+ if(p>0&&p<.1)return '不足 0.1%';
+ if(v<m.total&&p>99.9)return '超过 99.9%';
+ return fmt(Math.round(p*10)/10)+'%';
+}
+function note(m){
+ if(!m.list.length)return '当前情景没有项目记录。';
+ if(!m.known&&!m.missing.length)return '请复核汇总金额。';
+ const pending=m.missing.length?'有 '+m.missing.length+' 项未计入金额。':'';
+ if(!m.known)return pending+'待补齐计价条件后再计算占比。';
+ if(m.comparable)return pending+'降本潜力和产能折算均不能直接视为已节省的费用。';
+ return pending+(m.priced.some(x=>x.amount<0)?'含负值，保留净额和明细，不计算构成比例。':'合计为零，不计算构成比例。');
+}
+const dataScenario=$('#scenario'), modal=$('dialog');
+let currentModel, opener=null;
+const testItem=rows.find(x=>x.id==='bill')||rows.find(x=>x.kind==='time')||rows[0];
+dataScenario.querySelector('[value=missing]').disabled=testItem?.kind!=='time';
+if(!testItem)dataScenario.disabled=true;
+if(testItem){dataScenario.querySelector('[value=missing]').textContent=testItem.name+'缺单价';dataScenario.querySelector('[value=removed]').textContent='移除'+testItem.name}
+function getData(){
+ const option=dataScenario.value;
+ return rows.filter(r=>!(option==='removed'&&r===testItem)).map(r=>r===testItem&&option==='missing'?{...r,rate:null}:r);
+}
+function overview(m){
+ const {known,comparable,missing,list,priced,total,parts}=m;
+ const time=parts.find(x=>x.kind==='time'), cost=parts.find(x=>x.kind==='cost');
+ const hasBoth=time?.n&&cost?.n;
+ const count=missing.length?list.length+' 个项目中 '+priced.length+' 项已计价':list.length+' 个项目';
+ $('#count').textContent='年度综合价值　 ·　'+count;
+ $('#claim').textContent=!list.length?'暂无项目记录':!known?'项目金额仍待核对':missing.length?'已计价项目小计':!comparable?'按已核对项目汇总净额':hasBoth?'降本潜力与产能折算':time?.n?'已核对的产能折算价值':'同等采购条件下的降本潜力';
+ $('#total').textContent=known?money(total):'—';$('#unit').hidden=!known;
+ $('#total').classList.toggle('compact',known&&money(total).length>6);
+ const hs=list.filter(x=>x.hours!==null),h=hs.reduce((a,x)=>a+x.hours,0);
+ let message=hs.length?hs.length+' 个项目合计'+(h<0?'增加投入 ':'净省 ')+fmt(Math.abs(h))+' 小时。':'';
+ const unpriced=missing.filter(x=>x.hours!==null);
+ if(unpriced.length){
+  message+='其中'+(unpriced.length===1?unpriced[0].name:unpriced.length+' 项')+'的 '+fmt(unpriced.reduce((a,x)=>a+x.hours,0))+' 小时尚未折算金额。';
+ }
+ $('#hours').textContent=message;
+ const pct=comparable?(time?.sum??0)/total:0;
+ $('.wheel').hidden=!comparable;
+ $('.ring').style.setProperty('--ratio',(pct*100)+'%');
+ $('#ringlabel').textContent=(time?.n?'产能折算':'降本潜力')+(missing.length?'占小计':'占比');
+ $('#ratio').textContent=share(time?.n?time.sum:cost?.sum??null,m);
+ $('#groups').replaceChildren();
+ for(const group of parts){
+  const node=el('div',null,'group '+group.kind);
+  const heading=el('div',null,'middle');
+  heading.append(el('h2',categories[group.kind]),el('strong',group.sum===null?'待核':money(group.sum)+' 万元'));
+  const names=group.all.map(x=>x.name+(x.reason?'（'+x.reason+'）':'')).join('、');
+  node.append(heading,el('p',names));$('#groups').append(node);
+ }
+ $('#caveat').textContent=note(m);
+}
+function detailButton(x,label){
+ const btn=el('button',label);btn.type='button';btn.dataset.key=x.id;
+ btn.setAttribute('aria-haspopup','dialog');btn.onclick=()=>{opener=btn;show(x)};
+ return btn;
+}
+function comparisons(m){
+ const {ordered,priced,known,comparable,missing,total}=m;
+ const a=ordered[0],b=ordered[1];
+ $('#leading').textContent=!a?'暂无可比较的项目':!known?'逐项核对计价条件':
+  !comparable?'项目金额与核算状态':b?.amount>0&&priced.length>2?
+   a.name+'和'+b.name+'合计占'+(missing.length?'已计价金额 ':'总额 ')+share(a.amount+b.amount,m):
+   '按项目核对金额和占比';
+ const tbody=$('#detailRows');tbody.replaceChildren();
+ const max=Math.max(0,...priced.map(x=>x.amount));
+ for(const x of ordered){
+  const tr=el('tr',null,x.kind==='cost'?'cost':'time');
+  const name=el('th');name.scope='row';const btn=detailButton(x,x.name);
+  btn.append(el('span','↗','open'));name.append(btn);
+  const metric=el('td',null,'metric');
+  if(comparable&&x.amount!==null&&max>0){
+   const track=el('div',null,'track');track.setAttribute('aria-hidden','true');
+   const bar=el('i');bar.style.width=(100*x.amount/max)+'%';track.append(bar);metric.append(track);
+  }
+  metric.append(el('b',x.reason||money(x.amount)));
+  tr.append(name,el('td',x.category),metric,el('td',share(x.amount,m)));
+  tbody.append(tr);
+ }
+ $('#basis').textContent=(missing.length?'仅汇总已计价项目。':'')+(known?(missing.length?'小计 ':'合计 ')+money(total)+' 万元。':'')+(comparable?'':'占比不适用。');
+ if(ordered.length){$('#basis').append(el('span','点击项目名查看计算依据。','onScreen'),el('span','计算过程与统计范围见末页逐项记录。','onPaper'))}
+}
+function calcText(x){
+ const time=x.kind==='time';
+ const ops=time?'净省工时 × 标准工时单价':'采购数量 × 单位价差';
+ const a=time?fmt(x.hours)+' 小时':fmt(x.n)+' '+x.unit;
+ const b=fmt(x.rate)+(time?' 元/小时':' 元/'+x.unit);
+ return x.amount===null?[x.reason,x.hours!==null?fmt(x.hours)+' 小时，暂不折算':'暂不计入金额']:[ops,a+' × '+b+' ＝ '+money(x.amount)+' 万元'];
+}
+function timeLine(x){
+ return x.hours===null?'':fmt(x.n)+' '+x.unit+' × '+fmt(x.min)+' 分钟/'+x.unit+' ÷ 60 ＝ '+fmt(x.hours)+' 小时';
+}
+function equation(x){
+ const [label,formula]=calcText(x);const e=el('div',null,'eq');
+ e.append(el('small',label),el('strong',formula));return e;
+}
+function examples(m){
+ const group=$('.examples');group.replaceChildren();
+ const pool=m.parts.map(g=>m.ordered.find(x=>x.kind===g.kind&&x.amount!==null)||g.all[0]);
+ $('#methodTitle').textContent=pool.length===2?'采购看价差，提效看净省工时':!pool.length?'暂无可核算的项目':pool[0].kind==='time'?'提效看净省工时':'采购看同等条件下的价差';
+ for(const x of pool){
+  const art=el('article',null,x.kind);
+  art.append(el('small',x.category),el('h2',x.name),el('p',fallback(x.change,'业务变化待核')),equation(x),el('p',fallback(x.scope,'范围待核')),detailButton(x,'核对依据　＋'));group.append(art);
+ }
+ $('#methodNote').textContent=note(m);
+ $('#records').replaceChildren();
+ for(const x of m.ordered){
+  const record=el('div');record.append(el('h2',x.name+'　/　'+x.category),
+   el('p',[timeLine(x),calcText(x)[1],x.reason].filter(Boolean).join('　·　')),
+   el('p',fallback(x.scope,'范围待核')+'　依据为'+fallback(x.source,'待核材料')+'。'));
+  $('#records').append(record);
+ }
+}
+function show(x){
+ $('#kind').textContent=x.category+'　 /　虚构示例';
+ const title=el('h2',x.name);title.id='project';
+ $('#detail').replaceChildren(title,el('p',x.change),equation(x));
+ if(x.hours!==null)$('#detail').append(el('p',timeLine(x)));
+ $('#detail').append(el('h3','统计范围'),el('p',fallback(x.scope,'待核')),el('h3','核对材料'),el('p',fallback(x.source,'待核')));
+ modal.showModal();modal.scrollTop=0;
+}
+$('#close').onclick=()=>modal.close();
+modal.addEventListener('close',()=>{if(opener?.isConnected&&opener.getClientRects().length)opener.focus({preventScroll:true});opener=null});
+const pages=['value','mix','method'];
+function route(){
+ if(modal.open)modal.close();
+ const hash=location.hash.slice(1),current=pages.includes(hash)?hash:'value';
+ document.body.dataset.view=current;
+ for(const id of pages)$('#'+id).hidden=id!==current;
+ for(const a of all('nav a'))if(a.hash==='#'+current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+ scrollTo(0,0);
+}
+function render(){
+ currentModel=calculate(getData());all('main section').forEach(s=>s.dataset.mode=dataScenario.selectedOptions[0].textContent);overview(currentModel);comparisons(currentModel);examples(currentModel);route();
+}
+dataScenario.onchange=()=>{render();dataScenario.blur()};
+window.addEventListener('hashchange',route);
+window.addEventListener('keydown',e=>{
+ if(modal.open||e.ctrlKey||e.altKey||e.metaKey||e.target.matches('select,input,textarea'))return;
+ const i=pages.indexOf(document.body.dataset.view);
+ const next={ArrowRight:i+1,ArrowLeft:i-1,PageUp:i-1,PageDown:i+1,Home:0,End:pages.length-1}[e.key];
+ if(pages[next]){e.preventDefault();location.hash=pages[next]}
+});
+render();
+
+</script></body></html>
